@@ -10,7 +10,7 @@ Each of these should define an __end-to-end flow__ of what a user can do in the 
 
 To see our most relevant user stories, please visit the [MVP page](https://github.com/Colemodelo/wiki-practice/wiki/MVP)  
 
-MVP *WIP*  
+[MVP](https://github.com/Colemodelo/wiki-practice/wiki/MVP)  
 Post-MVP *WIP*  
 
 ## Workflow  
