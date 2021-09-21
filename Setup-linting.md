@@ -13,6 +13,7 @@
 - [ ] Create a ```.eslintrc.json``` file 
 <details>
    <summary>Put the following code into the file</summary>
+
    ```{  
     "extends": ["eslint:recommended", "prettier"],  
     "parserOptions": {  
