@@ -12,7 +12,7 @@
 - [ ] ```npm install -D eslint eslint-config-prettier```
 - [ ] Create a ```.eslintrc.json``` file 
 <details>
-<summary>Put the following code into the <code>.eslintrc.json</code></summary>
+<summary>Put the following code into this file</summary>
 
 ```
 {
