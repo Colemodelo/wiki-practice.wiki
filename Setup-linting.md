@@ -1,0 +1,2 @@
+## Prettier
+[ ] Install Prettier extension
