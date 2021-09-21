@@ -14,7 +14,8 @@
 <details>
 <summary>Put the following code into the file</summary>
 
-```{
+```
+{
     "extends": ["eslint:recommended", "prettier"],
     "parserOptions": {
       "ecmaVersion": 2021
@@ -26,7 +27,8 @@
       "commonjs": true
     },
     "settings": {}
-  }```
+}
+```
 
 </details>  
 
