@@ -39,6 +39,6 @@ In scripts in package.json
     "lint": "eslint \"**/*.{js,jsx}\" --quiet",
     "lint:fix": "eslint \"**/*.{js,jsx}\" --fix"
   },  
-```
-
-
+```  
+  
+Now to run format or lint your code, simply run ```npm run { command }``` - for example, ```npm run format```, ```npm run lint```, ```npm run lint:fix```
