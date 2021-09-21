@@ -23,8 +23,8 @@ Things we want to implement at some point.
 <summary>Admin assigns students to cohorts</summary>
 How to handle advanced students?  
 </details>  
-- Recover lost password
-- Choosing a name for the app
-- Cohorts close out at the end, available but archived, open-source, and public
-- Gamifying the app
-- Alumni directory - see what they're working on and possibly network with them
+- Recover lost password  
+- Choosing a name for the app  
+- Cohorts close out at the end, available but archived, open-source and public  
+- Gamifying the app  
+- Alumni directory - see what they're working on and possibly network with them  
