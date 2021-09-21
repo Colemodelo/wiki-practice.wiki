@@ -13,7 +13,6 @@
 - [ ] Create a ```.eslintrc.json``` file 
 <details>
    <summary>Put the following code into the file</summary>
-   <p>
 
    ```{  
     "extends": ["eslint:recommended", "prettier"],  
@@ -27,7 +26,7 @@
       "commonjs": true  
     },  
     "settings": {}  
-  }```  
+  }
+  \```  
 
-   </p>
 </details>
