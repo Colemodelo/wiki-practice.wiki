@@ -11,8 +11,8 @@
 - [ ] Install ESLint extension  
 - [ ] ```npm install -D eslint eslint-config-prettier```
 - [ ] Create a ```.eslintrc.json``` file 
- <details>
-<summary>Put the following code into this file</summary>
+   <details>
+   <summary>Put the following code into this file</summary>
 
 ```
 {
