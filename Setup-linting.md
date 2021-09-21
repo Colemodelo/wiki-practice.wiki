@@ -12,5 +12,18 @@
 - [ ] ```npm install -D eslint eslint-config-prettier```
 - [ ] Create a ```.eslintrc.json``` file 
 <details>
-   <summary>Put the following code into ```.eslintrc.json```</summary>
+   <summary>Put the following code into the file</summary>
+   ```{
+    "extends": ["eslint:recommended", "prettier"],
+    "parserOptions": {
+      "ecmaVersion": 2021
+    },
+    "env": {
+      "es6": true,
+      "browser": true,
+      "node": true,
+      "commonjs": true
+    },
+    "settings": {}
+  }```
 </details>
