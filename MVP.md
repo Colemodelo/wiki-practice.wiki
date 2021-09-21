@@ -19,8 +19,8 @@ Each of these should define an __end-to-end flow__ of what a user can do in the 
         c. Nudge for users to join Discord if they haven't already  
         d. Buttons: "Start at first week", and "Jump to latest week"  
     2. Main page  
-        i. Includes "If you're new we recommend: Getting started page" at the top  
+        a. Includes "If you're new we recommend: Getting started page" at the top  
     3. Sidebar for all current weeks  
     4. Nav to navigate to previous weeks  
     5. Users can check completed tasks using localStorage  
-        i. On refresh session, jumping to where they left - cookie?  
+        a. On refresh session, jumping to where they left - cookie?  
