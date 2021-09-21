@@ -1,5 +1,3 @@
-# 100Devs Bootcamp Task Tracker
-
 ## Links:
 #### [Admin Panel Wireframe](https://www.figma.com/proto/zYlexx2b5rDecH5MQi9eKe/100-DEVS---MVP-wireframe?node-id=632%3A2671&scaling=scale-down-width&page-id=350%3A102&starting-point-node-id=350%3A286)  
 #### [User Wireframe](https://www.figma.com/proto/zYlexx2b5rDecH5MQi9eKe/100-DEVS---MVP-wireframe?node-id=612%3A14&scaling=scale-down-width&page-id=335%3A2&starting-point-node-id=611%3A4&show-proto-sidebar=1)  
