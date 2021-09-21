@@ -1,2 +1,2 @@
 ## Prettier
- [ ] Install Prettier extension
+- [ ] Install Prettier extension
