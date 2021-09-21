@@ -27,7 +27,7 @@
       "commonjs": true  
     },  
     "settings": {}  
-  }```
+  }```  
 
    </p>
 </details>
