@@ -41,5 +41,5 @@ Things we're exploring and need clarity around, these may not be implemented.
 
 ## Specific Leon notes for this project  
 - Avoid indicators of progress (ex. progress bar)  
-- Transcripts of streams
+- Transcripts of streams?
 - Links to community resources - StreamTeam reviews
