@@ -30,7 +30,8 @@
 }
 ```
 </details>  
-In scripts in package.json 
+
+In scripts in package.json  
 
 ```  
 "scripts": {
