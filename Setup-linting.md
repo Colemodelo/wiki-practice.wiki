@@ -37,6 +37,7 @@ In scripts in package.json
     "format": "prettier --write \"**/*.{js,jsx}\"",
     "lint": "eslint \"**/*.{js,jsx}\" --quiet",
     "lint:fix": "eslint \"**/*.{js,jsx}\" --fix"
-  },```
+  },  
+```
 
 
