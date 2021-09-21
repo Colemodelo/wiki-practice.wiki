@@ -28,3 +28,18 @@ Things we want to implement at some point.
 - Cohorts close out at the end, available but archived, open-source and public  
 - Gamifying the app  
 - Alumni directory - see what they're working on and possibly network with them  
+
+## Questions  
+Things we're exploring and need clarity around, these may not be implemented.  
+- What do users have access to? Can they see all weeks?  
+- Time sensitive announcements or tasks? Suggested time to complete per task?  
+- Can users add their own tasks for themselves?  
+
+## General Leon notes (long-term)  
+- Anki integration (backlog)  
+- Collection of a user's contributions, for hiring
+
+## Specific Leon notes for this project  
+- Avoid indicators of progress (ex. progress bar)  
+- Transcripts of streams
+- Links to community resources - StreamTeam reviews
