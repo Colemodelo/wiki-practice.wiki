@@ -19,10 +19,9 @@ Code reviews for each PR (before merging into main)
 
 ## Backlog  
 Things we want to implement at some point.  
-<details>
-<summary>Admin assigns students to cohorts</summary>
-How to handle advanced students?  
-</details>  
+
+- Admin assigns students to cohorts
+    - How to handle advanced students?  
 
 - Recover lost password  
 - Choosing a name for the app  
