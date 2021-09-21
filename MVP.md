@@ -7,6 +7,7 @@ Each of these should define an __end-to-end flow__ of what a user can do in the 
 1. Admin Flow @route /admin  
    Admin can add tasks to specific weeks via admin panel. Links for all homework. No authorization.
     i. Log in for admin  
+
     ii. Admin has an admin panel that allows  
         a. Adding tasks for specific weeks  
         b. Ability to draft weeks for later manual publishing  
@@ -18,8 +19,10 @@ Each of these should define an __end-to-end flow__ of what a user can do in the 
         b. Intro to Leon videos  
         c. Nudge for users to join Discord if they haven't already  
         d. Buttons: "Start at first week", and "Jump to latest week"  
+
     ii. Main page  
         i. Includes "If you're new we recommend: Getting started page" at the top  
+
     iii. Sidebar for all current weeks  
     iv. Nav to navigate to previous weeks  
     v. Users can check completed tasks using localStorage  
