@@ -19,7 +19,7 @@ Code reviews for each PR (before merging into main)
 
 ## Backlog  
 Things we want to implement at some point.  
-- <details>
+<details>
 <summary>Admin assigns students to cohorts</summary>
 How to handle advanced students?  
 </details>  
