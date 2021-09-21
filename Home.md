@@ -10,3 +10,13 @@ Each of these should define an __end-to-end flow__ of what a user can do in the 
 
 To see our most relevant user stories, please visit the MVP page  
 
+MVP *wip*  
+Post-MVP *wip*  
+
+## Workflow  
+Pair programming - driver, navigator, and watchers  
+Code reviews for each PR (before merging into main)  
+
+## Backlog  
+Things we want to implement at some point.  
+
