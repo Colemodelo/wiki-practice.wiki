@@ -11,7 +11,7 @@ Each of these should define an __end-to-end flow__ of what a user can do in the 
 To see our most relevant user stories, please visit the [MVP page](https://github.com/Colemodelo/wiki-practice/wiki/MVP)  
 
 [MVP](https://github.com/Colemodelo/wiki-practice/wiki/MVP)  
-Post-MVP *WIP*  
+[Post-MVP](https://github.com/Colemodelo/wiki-practice/wiki/post-mvp)
 
 ## Workflow  
 Pair programming - driver, navigator, and watchers  
