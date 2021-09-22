@@ -2,7 +2,7 @@
 [Backend](https://github.com/Colemodelo/wiki-practice/wiki/backend)
 
 ## User Stories  
-Each of these should define an __end-to-end flow__ of what a user can do in the app (like a branch of functionality).  
+Each of these should define an <u>**end-to-end flow**</u> of what a user can do in the app (like a branch of functionality).  
 
 1. Admin Flow @route /admin  
    Admin can add tasks to specific weeks via admin panel. Links for all homework. No authorization.  
