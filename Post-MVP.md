@@ -1,1 +1,1 @@
-[Backend](https://github.com/Colemodelo/wiki-practice/wiki/backend)
+[Backend](https://github.com/Colemodelo/wiki-practice/wiki/back-end)
