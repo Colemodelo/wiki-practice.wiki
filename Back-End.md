@@ -8,6 +8,7 @@ TO DO:
 - [x] Routes: Move model code blocks to models  
 - [ ] Routes: Write new code blocks that show what front-end should CRUD  
 ### Auth Routes  
+
 GET /admin  
 - 
 POST /signup  
