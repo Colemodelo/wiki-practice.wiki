@@ -1,9 +1,9 @@
 ## Routes  
 Format: "METHOD" "ROUTE" "dESCRIPTION  
-```jsx
-@GET /LOGIN 
-@DESC LOGIN PAGE
-```
+```jsx  
+@GET /LOGIN   
+@DESC LOGIN PAGE  
+```  
 
 ## Models  
 
