@@ -1,5 +1,5 @@
 [Front-End](https://github.com/Colemodelo/wiki-practice/wiki/Front-End)  
-[Backend](https://github.com/Colemodelo/wiki-practice/wiki/back-end)
+[Back-End](https://github.com/Colemodelo/wiki-practice/wiki/back-end)
 
 ## User Stories  
 Each of these should define an <u>**end-to-end flow**</u> of what a user can do in the app (like a branch of functionality).  
