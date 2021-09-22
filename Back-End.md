@@ -38,7 +38,20 @@ POST /login
 	portfolioSite: ...,
 	isAdmin: Boolean,
 }
-```
+```  
+### Task  
+```jsx
+{
+	taskID: String,
+	week: Number,
+	category: String (video \ daily \ article \ ),
+	link: String (optional),
+	description: String,
+	internalNote: String (optional), // for admin?
+	
+}
+
+```  
 
 
 ## Controllers  
