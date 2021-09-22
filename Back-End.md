@@ -52,6 +52,19 @@ POST /login
 }
 
 ```  
+### Week  
+```jsx
+{
+	week: Number,
+	userId: { type: ObjectID, ref: User },
+	tasks: [ { type: Object, ref: Task } ],
+	completed: Boolean,
+	
+}
+
+Timestamps: true;
+```  
+
 
 
 ## Controllers  
