@@ -4,6 +4,8 @@ Format: "METHOD" "ROUTE" "dESCRIPTION
 @GET /LOGIN   
 @DESC LOGIN PAGE  
 ```  
+TO DO:  
+- [x] Routes: Move model code blocks to models
 
 ## Models  
 
