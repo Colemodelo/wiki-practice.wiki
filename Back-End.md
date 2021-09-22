@@ -9,8 +9,9 @@ TO DO:
 - [ ] Routes: Write new code blocks that show what front-end should CRUD  
 ### Auth Routes  
 GET /admin  
+- 
 POST /signup  
-
+- Creates a new user  
 ## Models  
 
 ## Controllers  
