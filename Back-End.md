@@ -6,7 +6,8 @@ Format: "METHOD" "ROUTE" "dESCRIPTION
 ```  
 TO DO:  
 - [x] Routes: Move model code blocks to models  
-- [ ] Routes: Write new code blocks that show what front-end should CRUD
+- [ ] Routes: Write new code blocks that show what front-end should CRUD  
+### Auth Routes
 
 ## Models  
 
