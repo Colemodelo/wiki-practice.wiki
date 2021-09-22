@@ -13,6 +13,15 @@ GET /admin
 
 POST /signup  
 - Creates a new user  
+
+POST /login  
+- Verify existing user  
+```jsx  
+{  
+	email: String,  
+	password: String,  
+}  
+```
 ## Models  
 
 ## Controllers  
