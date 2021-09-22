@@ -6,7 +6,7 @@
 #### [Setup linting](https://github.com/Colemodelo/wiki-practice/wiki/linting)
 
 ## User Stories  
-Each of these should define an __end-to-end flow__ of what a user can do in the app (like a branch of functionality). General format: As a (user role), I want to (goal) so that (reason), [for example.](https://www.uptech.team/blog/functional-vs-non-functional-requirements)  
+Each of these should define an <u>**end-to-end flow**</u> of what a user can do in the app (like a branch of functionality). General format: As a (user role), I want to (goal) so that (reason), [for example.](https://www.uptech.team/blog/functional-vs-non-functional-requirements)  
 
 To see our most relevant user stories, please visit the [MVP page](https://github.com/Colemodelo/wiki-practice/wiki/MVP)  
 
