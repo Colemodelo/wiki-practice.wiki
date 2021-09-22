@@ -24,6 +24,21 @@ POST /login
 ```
 ## Models  
 ### User  
+```jsx
+// Define what data sent will be
+{
+	email: String [required],
+	password: String [required],
+	userName: ...,
+	profilePic: ...,
+	discordName: ... [required],
+	twitterName: ...,
+	twitchName: ...,
+	githubName: ...,
+	portfolioSite: ...,
+	isAdmin: Boolean,
+}
+```
 
 
 ## Controllers  
