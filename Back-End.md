@@ -10,7 +10,7 @@ TO DO:
 ### Auth Routes  
 
 GET /admin  
-- later
+- later  
 POST /signup  
 - Creates a new user  
 ## Models  
