@@ -1,4 +1,4 @@
-[Front-End](https://github.com/Colemodelo/wiki-practice/wiki/MVP)  
+[Front-End](https://github.com/Colemodelo/wiki-practice/wiki/Front-End)  
 Backend *wip*  
 
 ## User Stories  
