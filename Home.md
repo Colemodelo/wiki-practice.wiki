@@ -24,7 +24,8 @@ Since 100Devs is remote, meeting at a single workstation. The driver should inst
 To learn more about pair programming visit this [link](https://martinfowler.com/articles/on-pair-programming.html)
 
 
-Code reviews for each PR (before merging into main)  
+### Code reviews  
+For each PR (before merging into main)  
 
 ## Backlog  
 Things we want to implement at some point.  
