@@ -17,9 +17,9 @@ To see our most relevant user stories, please visit the [MVP page](https://githu
 ### Pair programming   
 Pair programming is an agile software development technique in which two programmers team up together and work off of one computer. One person assumes the role of the "driver" while the other assumes the role of the "navigator". However, due to the unique nature of this project, sometimes there may be more than one person assuming a role.  
 
-The driver is responsible for writing the code while the navigator reviews the code being written and plans the strategy moving forward. The driver and navigator should be in constant communication sharing knowledge and interacting at least once every minute. Additionally, the roles should be switched frequently to allow for equal amounts of typing.  
+The driver is responsible for writing the code while the navigator reviews the code being written and plans the strategy moving forward. The driver and navigator should be in constant communication sharing knowledge and interacting at least once every minute. Additionally, the roles should be switched frequently to allow for equal amounts of typing and work distribution.  
 
-Since 100Devs is global and remote, meeting at a single workstation is impossible. In order to replicate that experience, Discord should be used for communication while the driver should instead utilize [VSC Liveshare](https://www.youtube.com/watch?v=A2ceblXTBBc). Ideally, pair programming should give the benefit of knowledge sharing, "on-the-go" code reviews, team-building, multiple perspectives,
+Since 100Devs is global and remote, meeting at a single workstation is impossible. In order to replicate that experience, Discord should be used for communication while [VSC Liveshare](https://www.youtube.com/watch?v=A2ceblXTBBc) utilized for enhanced screen-sharing. Ideally, pair programming should give the benefit of knowledge sharing, "on-the-go" code reviews, team-building, multiple perspectives, and collective code ownership
 
 To learn more about pair programming visit this [link](https://martinfowler.com/articles/on-pair-programming.html)
 
