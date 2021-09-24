@@ -15,7 +15,7 @@ To see our most relevant user stories, please visit the [MVP page](https://githu
 
 ## Workflow  
 ### Pair programming   
-Pair programming is an agile software development technique in which two programmers team up onto one computer. One person assumes the role of *driver* while the other assumes the role of *navigator/observer*. Due to the nature of this project, sometimes there can be more than one person assuming a role when working on a ticket. 
+Pair programming is an agile software development technique in which two programmers team up together and work off of one computer. One person assumes the role of *driver* while the other assumes the role of *navigator/observer*. Due to the nature of this project, sometimes there can be more than one person assuming a role when working on a ticket. 
 
 Code reviews for each PR (before merging into main)  
 
