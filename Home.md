@@ -19,7 +19,7 @@ Pair programming is an agile software development technique in which two program
 
 The driver is responsible for writing the code while the navigator reviews the code being written and plans the strategy moving forward. The driver and navigator should be in constant communication sharing knowledge and interacting at least once every minute. Additionally, the roles should be switched frequently to allow for equal amounts of typing.  
 
-Since 100Devs is global and remote, meeting at a single workstation is impossible. Therefor, the driver should instead utilize [VSC Liveshare](https://www.youtube.com/watch?v=A2ceblXTBBc) to replicate the experience of working from one computer and Discord for communication. Ideally, pair programming should give the benefit of knowledge sharing, "on-the-go" code reviews, team-building, multiple perspectives,
+Since 100Devs is global and remote, meeting at a single workstation is impossible. Therefore, the driver should instead utilize [VSC Liveshare](https://www.youtube.com/watch?v=A2ceblXTBBc) to replicate the experience of working from one computer and Discord for communication. Ideally, pair programming should give the benefit of knowledge sharing, "on-the-go" code reviews, team-building, multiple perspectives,
 
 To learn more about pair programming visit this [link](https://martinfowler.com/articles/on-pair-programming.html)
 
