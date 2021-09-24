@@ -15,7 +15,11 @@ To see our most relevant user stories, please visit the [MVP page](https://githu
 
 ## Workflow  
 ### Pair programming   
-Pair programming is an agile software development technique in which two programmers team up together and work off of one computer. One person assumes the role of *driver* while the other assumes the role of *navigator/observer*. Due to the nature of this project, sometimes there can be more than one person assuming a role when working on a ticket. 
+Pair programming is an agile software development technique in which two programmers team up together and work off of one computer. One person assumes the role of the "driver" while the other assumes the role of the "navigator". However, due to the unique nature of this project, sometimes there may be more than one person assuming a role. The driver is responsible for writing the code while the navigator reviews the code being written and plans the strategy moving forward. The driver and navigator should be in constant communication sharing knowledge and interacting at least once every minute. Additionally, the roles should be switched frequently to allow for equal amounts of typing
+Since 100Devs is remote, meeting at a single workstation. The driver should instead utilize [VSC Liveshare] to replicate the experience of working from one computer. Ideally, pair programming should give the benefit of "on-the-go" code reviews, knowledge sharing, team-building
+
+To learn more about pair programming visit this [link](https://martinfowler.com/articles/on-pair-programming.html)
+
 
 Code reviews for each PR (before merging into main)  
 
